@@ -1,3 +1,3 @@
-# Welcome to the PartyHubServer wiki!
+# Welcome to the PartyHub-Server wiki!
 
-[Conventions](https://github.com/PartyHubAT/PartyHubServer/wiki/Conventions)
+Learn how to develop a game for the server [here](https://github.com/PartyHubAT/server/wiki/Developing-a-game-for-PartyHub).
