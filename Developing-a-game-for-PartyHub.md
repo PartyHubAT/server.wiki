@@ -4,8 +4,6 @@
 ## Create the main server file
 <!-- Explanation and example file -->
 ## Create the settings file
-<!-- Explanation and example file -->
-## Create your game app
 The Settings.js file is structured in such a way that there are always two properties. The property Form contains information about the individual input fields and the property DefaultValues contains the default values for these properties.
 <img width="616" alt="image" src="https://user-images.githubusercontent.com/14278454/153576137-62591ba0-1f51-4f53-a208-2e627f6f555c.png">
 
@@ -29,7 +27,7 @@ If it is a Checkbox field, it does not support any extra properties.
 ### Select
 
 If it is a select field, it may also have the option of whether multiple selection is possible. If this is desired, the 'multiple' value must be set to true. Furthermore, you can specify the available options for single or multi-select with an array in the 'options' property.
-
+## Create your game app
 ### Choose your technology
 <!-- Everything is allowed -->
 ### Interacting with the server
