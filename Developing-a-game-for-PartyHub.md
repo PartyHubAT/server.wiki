@@ -11,6 +11,8 @@ Each input field can consist of a specific 'type', which can be: Number, String,
 
 ### Example
 To get a good overview, it is worth taking a look at the settings.js example.
+![image](https://user-images.githubusercontent.com/14278454/153590667-24441056-71ad-4ec6-a37e-e21d3627e0a0.png)
+
 
 ### Default values
 In the Settings.js file, so-called default values can be set for all fields. These are then preselected during selection or are used if no values are set by the host. The respective property in the defaultValues object must then have the same name as the input money in the form object.
